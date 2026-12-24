@@ -1,0 +1,11 @@
+# Direct runtime dependencies for the five root-level FBA modules.
+# Verified with CPython 3.10 on WSL2 Ubuntu 24.04 (x86_64).
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+torch==2.5.1+cu124
+numpy==2.2.6
+scipy==1.15.3
+networkx==3.3
+thinqpbo==0.1.5
+pandas==2.3.2
+openpyxl==3.1.5

@@ -1,0 +1,10 @@
+{
+  "real_pairs": ["AT-DM", "CE-AT", "CE-DM", "CE-MM", "MM-AT", "MM-DM", "RN-AT", "RN-CE", "RN-DM", "RN-MM", "RN-SP", "SP-AT", "SP-CE", "SP-DM", "SP-MM"],
+  "noise_levels": [5, 10, 15, 20, 25],
+  "presets": {
+    "real": {"data": "real", "objectives": ["EC", "ICS", "S3"], "sequence_weights": [0], "init_kkt_weights": [3], "go": false},
+    "noise": {"data": "noise", "objectives": ["EC"], "sequence_weights": [0], "init_kkt_weights": [3], "go": false},
+    "noise-scan": {"data": "noise", "objectives": ["EC"], "sequence_weights": [0], "init_kkt_weights": [3, 0.5, 1, 2, 4, 5], "go": false},
+    "go": {"data": "real", "objectives": ["S3"], "sequence_weights": [3], "init_kkt_weights": [3], "go": true}
+  }
+}
